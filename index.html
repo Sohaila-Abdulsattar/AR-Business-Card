@@ -9,8 +9,38 @@
     <script src="https://aframe.io/releases/1.4.1/aframe.min.js"></script>
     <!-- Stable AR.js build -->
     <script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js@3.4.5/aframe/build/aframe-ar.js"></script>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        height: 100%;
+        width: 100%;
+      }
+      #overlay-text {
+        position: fixed;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        font-size: 24px;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: rgba(0, 0, 0, 0.7);
+        padding: 20px 40px;
+        border-radius: 10px;
+        z-index: 1000;
+        pointer-events: none;
+        transition: opacity 0.5s ease-out;
+      }
+      #overlay-text.hidden {
+        opacity: 0;
+        pointer-events: none;
+      }
+    </style>
   </head>
   <body>
+    <div id="overlay-text">Please point your camera at the QR code</div>
     <a-scene
       embedded
       vr-mode-ui="enabled:false"
@@ -97,5 +127,19 @@
 
       <a-entity camera cursor="fuse:false; rayOrigin:mouse"></a-entity>
     </a-scene>
+    <script>
+      // Hide overlay when marker is detected
+      const marker = document.querySelector('#m');
+      const overlayText = document.getElementById('overlay-text');
+      
+      marker.addEventListener('markerFound', function() {
+        overlayText.classList.add('hidden');
+      });
+      
+      // Optional: Show overlay again when marker is lost
+      marker.addEventListener('markerLost', function() {
+        overlayText.classList.remove('hidden');
+      });
+    </script>
   </body>
 </html>
