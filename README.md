@@ -1,10 +1,10 @@
 # AR Business Card
 
-I like building things that work well and are well designed, and I wanted my business card to be one of them. It's also a nice thing to hand out at networking events! :)
+I like making things that are both useful and well designed, so I gave my business card some AR features. Handing this out at networking events and seeing people's reactions has been the best part! :)
 
 <img src="mockup-card.png" alt="My business card, front and back" width="650">
 
-The back of my business card has an AR marker with a QR code inside it. Scanning the QR code opens a web page, and pointing your camera at the card brings up five AR cards floating above it: a greeting in the middle, with my LinkedIn, GitHub, CV and website around it. Tap any of them to open the link.
+The back of my business card has an AR marker with a QR code inside it. Scanning the code opens a web page, and pointing your camera at the marker brings up five floating panels: a greeting in the middle, with my LinkedIn, GitHub, CV and website around it. Tap any of them to open the link.
 
 <img src="mockup-ar.png" alt="The AR cards floating above the marker" width="650">
 
@@ -14,7 +14,7 @@ Scan the marker below with your phone camera. Once the page loads, keep the came
 
 <img src="marker.png" alt="AR marker with QR code" width="250">
 
-## How it works
+## How it works in a nutshell
 
 * AR.js tracks a custom pattern marker, with the QR code inside its border.
 * A-Frame anchors the cards to the marker and handles taps.
