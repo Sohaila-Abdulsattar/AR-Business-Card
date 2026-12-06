@@ -17,6 +17,6 @@ Scan the marker below with your phone camera. Once the page loads, keep the came
 ## How it works in a nutshell
 
 * AR.js tracks a custom pattern marker, with the QR code inside its border.
-* A-Frame anchors the cards to the marker and handles taps.
-* The cards are drawn on a canvas in the browser.
+* A-Frame anchors the panels to the marker and handles taps.
+* The panels are drawn on a canvas in the browser.
 * It's a static web page, so it simply runs in any phone browser.
