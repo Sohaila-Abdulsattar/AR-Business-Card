@@ -2,11 +2,11 @@
 
 I like building things that work well and are well designed, and I wanted my business card to be one of them. It's also a nice thing to hand out at networking events! :)
 
-![My business card, front and back](mockup-card.png)
+<img src="mockup-card.png" alt="My business card, front and back" width="650">
 
 The back of my business card has an AR marker with a QR code inside it. Scanning the QR code opens a web page, and pointing your camera at the card brings up five AR cards floating above it: a greeting in the middle, with my LinkedIn, GitHub, CV and website around it. Tap any of them to open the link.
 
-![The AR cards floating above the marker](mockup-ar.png)
+<img src="mockup-ar.png" alt="The AR cards floating above the marker" width="650">
 
 ## Try it without the card
 
